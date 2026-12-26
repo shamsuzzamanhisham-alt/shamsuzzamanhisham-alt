@@ -1,139 +1,46 @@
-<h1 align="center">Hi 👋, I'm Shaikh Shamsuzzaman Hisham</h1>
-<h3 align="center">Computer Science & Engineering Student | Full Stack Developer | Problem Solver</h3>
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Computer+Science+Student;AI+%26+ML+Enthusiast;Full+Stack+Developer;Backend+Developer;MERN+Stack+Enthusiast;Open+to+Internships" />
-</p>
+# Shaikh Shamsuzzaman Hisham
 
----
+**Computer Science and Engineering student · Undergraduate Teaching Assistant**  
+East West University · Dhaka, Bangladesh
 
-## 🚀 About Me
+[Portfolio](https://shaikhhisham.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/shaikh-hisham2023260179/) · [Email](mailto:shamsuzzamanhisham@gmail.com)
 
-- 🎓 CSE Student at **East West University**
-- 📊 CGPA: **3.82 / 4.00**
-- 🏆 **Dean's Scholarship** Recipient — East West University
-- 💻 Interested in **Software Engineering, Backend, Full Stack**
-- 🌱 Currently learning **AI and Machine Learning**
-- 📫 Reach me: **shamsuzzamanhisham@gmail.com**
+I’m interested in how models learn from signals when labeled data is scarce. I want to study how self-supervised learning can reduce the need for annotations and how to tell when a model becomes unreliable on data from a new sensor.
 
----
+I’m looking for funded research opportunities at the master’s or direct-entry PhD level in **signal processing, machine learning and intelligent sensing**. I also build web applications and work with IoT and automation.
 
-## 🌐 Connect With Me
+## Selected projects
 
-<p align="left">
-<a href="https://github.com/shamsuzzamanhisham-alt" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=github" height="40" />
-</a>
-<a href="https://www.linkedin.com/in/shaikh-hisham2023260179/" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />
-</a>
-</p>
+### [Online Food Delivery](https://github.com/shamsuzzamanhisham-alt/Online_Food_DeliVary)
 
----
+I led a four-person team building a customer storefront, an admin dashboard and a REST API. I worked on authentication, API design and MongoDB integration. The app supports card payments, cash on delivery and order tracking.
 
-## 🛠 Tech Stack
+[React storefront](https://github.com/shamsuzzamanhisham-alt/Online_Food_DeliVary/tree/main/Frontend) · [Express API](https://github.com/shamsuzzamanhisham-alt/Online_Food_DeliVary/tree/main/backend/src) · [Admin dashboard](https://github.com/shamsuzzamanhisham-alt/Online_Food_DeliVary/tree/main/admin)
 
-### Languages
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript" />
-</p>
+### [Personal portfolio](https://github.com/shamsuzzamanhisham-alt/portfilio_hisham)
 
-### Frontend
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css" />
-</p>
+My portfolio uses React and TypeScript to present projects and academic work. Its editor lets me preview changes privately before publishing them. The certificate gallery pairs each image with its details and adjusts the number of columns to the available space.
 
-### Backend
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
+## Teaching and education
 
-### Database
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
+In Fall 2026, I supported **82 students** across three sections of Algorithms and Machine Learning at East West University. I conducted **19 lab sessions** and prepared **22 teaching materials**. The department recognized my work with a Certificate of Excellence in Teaching Assistantship.
 
-### Data & ML Libraries
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+- **B.Sc. in Computer Science and Engineering** · Expected mid-2027
+- **CGPA 3.87/4.00** through Fall 2026 · Four consecutive semesters with a 4.00 GPA
+- **Academic honors** · 100% Merit Scholarship, Dean’s List and Medha Lalon Scholarship
+- **Competition** · Second place in the Math Olympiad at Search Your Innovation 3.0, 2025
 
-### Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,npm" />
-</p>
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+## Other work
 
----
+- **City Distance Finder** compares routes with the fewest stops using breadth-first search and the shortest distances using Floyd–Warshall.
+- **Career Path Recommender** combines graph traversal, reachability analysis, knapsack optimization and string matching.
+- **Media House Production System** is a Java project for which I coordinated a four-person team and integrated changes across Git branches.
+- **Dental Management System** is a Java desktop application for clinic workflows.
 
-## 📂 Featured Projects
+## Tools I use
 
-<details>
-<summary>🔍 Career Path Recommender — Algorithm Design</summary>
-
-Graph-based recommendation system implementing:
-- DFS & BFS traversal
-- Warshall Algorithm
-- 0/1 Knapsack
-- Rabin-Karp string matching
-
-</details>
-
-<details>
-<summary>🗺️ City Distance Finder — Shortest Path Algorithms</summary>
-
-Shortest path computation tool featuring:
-- BFS traversal
-- Floyd-Warshall algorithm for inter-city distances
-
-</details>
-
-<details>
-<summary>🍔 Online Food Delivery System — Team Lead | MERN Stack</summary>
-
-Led a 4-member team to build a full-stack web application:
-- JWT Authentication & Authorization
-- REST API Design
-- MongoDB Integration
-- React Frontend & Node.js/Express Backend
-- Git/GitHub version control & branch management
-
-</details>
-
-<details>
-<summary>🎬 MPHMS — Media House Production System — Team Lead | Java</summary>
-
-Led a 4-member team to develop a Java-based production workflow system:
-- Technical Lead responsible for task coordination and timelines
-- Clean code architecture using OOP principles
-- Version control via Git/GitHub with branch & merge management
-
-</details>
-
-<details>
-<summary>🏥 Dental Management System — Java</summary>
-
-Enterprise-level Java application for comprehensive dental clinic management and workflows.
-
-</details>
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shamsuzzamanhisham-alt&show_icons=true&theme=tokyonight" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shamsuzzamanhisham-alt&theme=tokyonight" />
-</p>
-
----
-
-## 🧠 Competitive Programming
-
-```cpp
-while(!success) {
-    learn();
-    build();
-    improve();
-}
-```
+| Area | Tools |
+| --- | --- |
+| Machine learning and data analysis | Python, PyTorch, pandas, SQL |
+| Algorithms and desktop applications | C, C++, Java, JavaFX, Maven |
+| Web development | TypeScript, JavaScript, React, Node.js, Express, MongoDB, MySQL |
