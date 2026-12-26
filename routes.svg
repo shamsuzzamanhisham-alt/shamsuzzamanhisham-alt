@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 288" width="840" height="288" role="img" aria-labelledby="title desc">
+  <title id="title">City Distance Finder route puzzle</title>
+  <desc id="desc">Travel times in minutes. From A to E via B takes 3 plus 6. The direct trip takes 12. Via C and D the times are 2, 2 and 3.</desc>
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.25" fill="#36475d"/></pattern>
+    <style>
+      text {font: bold 22px 'DejaVu Sans',sans-serif; text-anchor:middle;fill:#f4f8ff}
+      .time text {font:bold 21px 'DejaVu Sans Mono',monospace;fill:#091326}
+      .trail {stroke-dasharray:1 25;animation: travel 4s linear infinite}
+      @keyframes travel {to{stroke-dashoffset:-104}}
+      @media (prefers-reduced-motion:reduce){.trail{animation:none}}
+    </style>
+    <path id="upper" d="M80 144 184 48H656L760 144"/>
+    <path id="direct" d="M80 144H760"/>
+    <path id="lower" d="M80 144 184 240H656L760 144"/>
+  </defs>
+  <rect width="840" height="288" rx="20" fill="#0c1729"/>
+  <rect width="840" height="288" rx="20" fill="url(#grid)"/>
+  <g fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#upper" stroke="#54d9d2"/><use href="#direct" stroke="#ffd083"/><use href="#lower" stroke="#b4a1ff"/>
+    <g class="trail" stroke="#ffffff" stroke-width="4"><use href="#upper"/><use href="#direct"/><use href="#lower"/></g>
+  </g>
+  <g fill="#152840" stroke-width="4">
+    <circle cx="420" cy="48" r="24" stroke="#54d9d2"/>
+    <circle cx="288" cy="240" r="24" stroke="#b4a1ff"/>
+    <circle cx="552" cy="240" r="24" stroke="#b4a1ff"/>
+    <circle cx="80" cy="144" r="30" stroke="#fff"/>
+    <circle cx="760" cy="144" r="30" stroke="#fff"/>
+  </g>
+  <text x="80" y="152">A</text><text x="760" y="152">E</text><text x="420" y="56">B</text>
+  <text x="288" y="248">C</text><text x="552" y="248">D</text>
+  <g class="time">
+    <g fill="#54d9d2"><rect x="249" y="30" width="48" height="36" rx="9"/><rect x="543" y="30" width="48" height="36" rx="9"/></g>
+    <rect x="392" y="126" width="56" height="36" rx="9" fill="#ffd083"/>
+    <g fill="#b4a1ff"><rect x="150" y="212" width="48" height="36" rx="9"/><rect x="396" y="222" width="48" height="36" rx="9"/><rect x="642" y="212" width="48" height="36" rx="9"/></g>
+    <text x="273" y="56">3</text><text x="567" y="56">6</text><text x="420" y="152">12</text>
+    <text x="174" y="238">2</text><text x="420" y="248">2</text><text x="666" y="238">3</text>
+  </g>
+</svg>
